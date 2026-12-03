@@ -27,7 +27,15 @@
     "846fde85dd8af691b3731335cc41cc12dfb0bda9": 1796138776236
   },
   "alerted": {},
-  "failures": {},
+  "failures": {
+    "zh: 上海微电子 上市": 1,
+    "zh: 上海微电子 借壳": 1,
+    "zh: 上海微电子 IPO 辅导": 1,
+    "zh: 芯上微装": 1,
+    "zh: 中旗新材 光刻机 借壳 (unconfirmed rumor)": 1,
+    "en: SMEE IPO": 1,
+    "en: SMEE reverse merger": 1
+  },
   "seeded": {
     "zh: 上海微电子 上市": 1790332845496,
     "zh: 上海微电子 借壳": 1790332845496,
