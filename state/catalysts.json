@@ -183,10 +183,14 @@
     "ce648ab29ddd439c99b0fd948043343d692339de": 1796437614560,
     "dc2b2ea1f4e3cbffeb3bfda623aea32e7101cad5": 1796476901931,
     "a61b85c9961f3f858f96745835eb581ce50cc808": 1796507666703,
-    "88b631b75eff6f165345c87e608aed6f66172397": 1796507666703
+    "88b631b75eff6f165345c87e608aed6f66172397": 1796507666703,
+    "e6fe50eff7a36728684f8476118b604fcf6da915": 1796563873671
   },
   "alerted": {},
-  "failures": {},
+  "failures": {
+    "en: ASML Dutch government": 1,
+    "en: chip export controls China": 1
+  },
   "seeded": {
     "en: ASML export controls": 1790378328290,
     "en: ASML Dutch government": 1790378328290,
