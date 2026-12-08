@@ -188,10 +188,13 @@
     "c76a982df34cd16a8dcdbe2d2ee1ebcd64b73934": 1796656993008,
     "77ae7183c9e6deab9b39cbab69d1b819aed5fd75": 1796656993008,
     "364205a1743e9bd325d6536b0d47263bba425bf0": 1796656993008,
-    "b400b393b8880bfec791bb38e799bd6bb504fa44": 1796656993008
+    "b400b393b8880bfec791bb38e799bd6bb504fa44": 1796656993008,
+    "eecb65251abb2b9d5412d705d134e844ecfe9da7": 1796706112248
   },
   "alerted": {},
-  "failures": {},
+  "failures": {
+    "zh: 阿斯麦 出口管制": 1
+  },
   "seeded": {
     "en: ASML export controls": 1790378328290,
     "en: ASML Dutch government": 1790378328290,
