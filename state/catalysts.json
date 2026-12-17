@@ -236,10 +236,14 @@
     "65a21b4b458c949a5861e25e992da4c7e8ffc0f9": 1797441322070,
     "d25e145e22eef615a0e03a5cda8a518102e1f522": 1797465968478,
     "480c808ae5972ef10c81e4cc5fee7cee6c23e17c": 1797465968478,
-    "807c12ee869b04a6adbaf4a4c0f836af41b1003d": 1797486817265
+    "807c12ee869b04a6adbaf4a4c0f836af41b1003d": 1797486817265,
+    "6655783d40bfb80d726665846c2e67da563b6e14": 1797512845938
   },
   "alerted": {},
-  "failures": {},
+  "failures": {
+    "en: chip export controls China": 1,
+    "en: SMIC capacity OR breakthrough": 1
+  },
   "seeded": {
     "en: ASML export controls": 1790378328290,
     "en: ASML Dutch government": 1790378328290,
