@@ -241,8 +241,8 @@
   },
   "alerted": {},
   "failures": {
-    "en: chip export controls China": 1,
-    "en: SMIC capacity OR breakthrough": 1
+    "en: SMIC capacity OR breakthrough": 2,
+    "en: ASML Dutch government": 1
   },
   "seeded": {
     "en: ASML export controls": 1790378328290,
