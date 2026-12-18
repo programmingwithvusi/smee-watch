@@ -241,7 +241,15 @@
     "54ef90a8953a3fa388dcea133f4f68c69c6b2dc5": 1797550704587
   },
   "alerted": {},
-  "failures": {},
+  "failures": {
+    "en: ASML export controls": 1,
+    "en: ASML Dutch government": 1,
+    "en: chip export controls China": 1,
+    "en: SMIC entity list OR sanctions": 1,
+    "en: SMIC capacity OR breakthrough": 1,
+    "zh: 中芯国际 制裁 实体清单": 1,
+    "zh: 阿斯麦 出口管制": 1
+  },
   "seeded": {
     "en: ASML export controls": 1790378328290,
     "en: ASML Dutch government": 1790378328290,
