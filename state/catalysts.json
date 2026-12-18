@@ -238,18 +238,12 @@
     "480c808ae5972ef10c81e4cc5fee7cee6c23e17c": 1797465968478,
     "807c12ee869b04a6adbaf4a4c0f836af41b1003d": 1797486817265,
     "6655783d40bfb80d726665846c2e67da563b6e14": 1797512845938,
-    "54ef90a8953a3fa388dcea133f4f68c69c6b2dc5": 1797550704587
+    "54ef90a8953a3fa388dcea133f4f68c69c6b2dc5": 1797550704587,
+    "2ff6c3f442fd503e3c538d8698348ec059ed2254": 1797598037820,
+    "9877ebcaf8c35cc03bc33ae2aeeabd4b4ca43ba1": 1797598037820
   },
   "alerted": {},
-  "failures": {
-    "en: ASML export controls": 1,
-    "en: ASML Dutch government": 1,
-    "en: chip export controls China": 1,
-    "en: SMIC entity list OR sanctions": 1,
-    "en: SMIC capacity OR breakthrough": 1,
-    "zh: 中芯国际 制裁 实体清单": 1,
-    "zh: 阿斯麦 出口管制": 1
-  },
+  "failures": {},
   "seeded": {
     "en: ASML export controls": 1790378328290,
     "en: ASML Dutch government": 1790378328290,
