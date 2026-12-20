@@ -2930,7 +2930,10 @@
     "ea7b754a2f0466ecca9968326b29f8c553a1a558": 1797744766520
   },
   "alerted": {},
-  "failures": {},
+  "failures": {
+    "en: Anthropic IPO": 1,
+    "en: OpenAI IPO": 1
+  },
   "seeded": {
     "en: Anthropic IPO": 1791857567797,
     "en: OpenAI IPO": 1791857567797,
