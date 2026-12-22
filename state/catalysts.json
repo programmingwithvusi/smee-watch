@@ -248,11 +248,7 @@
     "fa9647fec9b34d71781bdae5f8d90746d739e06f": 1797866691997
   },
   "alerted": {},
-  "failures": {
-    "en: ASML export controls": 1,
-    "en: ASML Dutch government": 1,
-    "zh: 中芯国际 制裁 实体清单": 1
-  },
+  "failures": {},
   "seeded": {
     "en: ASML export controls": 1790378328290,
     "en: ASML Dutch government": 1790378328290,
