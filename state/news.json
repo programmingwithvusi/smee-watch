@@ -45,7 +45,11 @@
     "6f44b15441ce6ecfe4cc9b4b37a6062027196ea6": 1797332895199
   },
   "alerted": {},
-  "failures": {},
+  "failures": {
+    "zh: 上海微电子 上市": 1,
+    "zh: 芯上微装": 1,
+    "en: SMEE reverse merger": 1
+  },
   "seeded": {
     "zh: 上海微电子 上市": 1790332845496,
     "zh: 上海微电子 借壳": 1790332845496,
