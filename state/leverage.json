@@ -2991,7 +2991,12 @@
     "3835a435b001643cddf52f8ddf6ad7f4899b9ca0": 1797986450961
   },
   "alerted": {},
-  "failures": {},
+  "failures": {
+    "en: Anthropic IPO": 1,
+    "en: OpenAI IPO": 1,
+    "en: Anthropic secondary market": 1,
+    "en: OpenAI secondary market": 1
+  },
   "seeded": {
     "en: Anthropic IPO": 1791857567797,
     "en: OpenAI IPO": 1791857567797,
