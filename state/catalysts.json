@@ -296,14 +296,11 @@
     "fc31e117a2b023eed3a6cc3f32ab068f0f46d55f": 1798132573458,
     "c9892c25290fbab15dd7e9edc7a261f95a8176e4": 1798152976586,
     "2ee109bcfc0892b5c4e156a6c10450b1cd09bf44": 1798152976586,
-    "ef18493ae7c0855ddd44e461cae5713b624d6c0b": 1798178475706
+    "ef18493ae7c0855ddd44e461cae5713b624d6c0b": 1798178475706,
+    "3ef6229b7effbe69d747575aca329ff757649a8f": 1798206519278
   },
   "alerted": {},
-  "failures": {
-    "en: ASML Dutch government": 1,
-    "en: SMIC entity list OR sanctions": 1,
-    "en: SMIC capacity OR breakthrough": 1
-  },
+  "failures": {},
   "seeded": {
     "en: ASML export controls": 1790378328290,
     "en: ASML Dutch government": 1790378328290,
