@@ -1,6 +1,69 @@
 {
   "items": [
     {
+      "id": "3aa44ab421c4ad2aef7390dfb110ccd59ea57f2f",
+      "title": "What happens if Iran closes the Strait of Hormuz? - Latest news from Azerbaijan",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mMDZFaUlmZ2YzWVJwSmtIOHBOOWJWdUNNc0cyblVFZ3VjTUNsbU1uUDctWVB4VmFnb3d0dFJjMjAyS0xxTUlYWC01dTc5b1JFOGtIaUhSalE1WTBzQVlqS1h2cm15c1FhNko1eGtyS2hheXkxQWpvOQ?oc=5",
+      "themes": [
+        "oil-geopolitics"
+      ],
+      "ts": 1798315467000
+    },
+    {
+      "id": "235392c90528462277dc945ed2edbbc3f7d58310",
+      "title": "Margin Debt and Inflation Threaten US Stocks in 2027 - Limapagi",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80QlNjMG1aWUFib2gxMUlFcVd3ZkptZk5qUkpjcUNxOGVBT1hpaWRsQk1FWjF1MENIUm5rQW5ueXFtSHZYTk16RndnSHAyaTQ4bjNfUmZOU3hpOGU4VnYyZEFzZWVuZC1QRVExag?oc=5",
+      "themes": [
+        "rates-inflation"
+      ],
+      "ts": 1798314900000
+    },
+    {
+      "id": "9fbb6f7dac8cc55cc72dc543c327c06cd4b83749",
+      "title": "SpaceX Will Be “Building More Than Amazon” in 2027, per SemiAnalysis. Can Amazon’s Capex Keep Up? - TIKR.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSFJXTjRtUmlqaERWWkp4V055bVdueHM4MG5BcTJ3QVhzb0cwWFRZUXE3TUx3M1lGWHAwN3FOVWJGYjEwdzRoZTNyU0xEVzFSSDdERXlTYlY4dWtyVXJnbWI3LXVNLVlEQUJGZGhSVFJpZnRzelBUcE53elF4bzVpUXRKNGxTUWNEbVQwVEw1WUxGd3IyQVp3ZVZ1am1GU2VZXzNDcDJKcmdpdlZJN0ZjN1NGdVVSWjdk?oc=5",
+      "themes": [
+        "ai-spending"
+      ],
+      "ts": 1798314075000
+    },
+    {
+      "id": "c6d75287f5c9a99b9908d28366f2a4dc187c3ed0",
+      "title": "Londonmetric Share Price Rises 0.52% After Earnings Growth - JournalArta",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONUVRWU5QNXJnd05YY2RvQTdReGc2SU03aUtSdjlacUFtb0VpMHdsQ0FFRUJEaGFxdnZZR1BvMms2alF2SVZ2U2NTZnpBZ0tTdUJ5cnQ1RDhPQ0VpRlV1SVJja2dhcG1DVFFwa2F0UnBIWVhGdnpNNV9zU1NvaFJkNGpENlRUNG1WMmdfeEpjME9TWHJyR0xqX1hXSG5fdlVpQVBFNmR3?oc=5",
+      "themes": [
+        "earnings"
+      ],
+      "ts": 1798313969000
+    },
+    {
+      "id": "f51bed08be6590566a6c5e944bc298b5d7546ea7",
+      "title": "UAE strongly condemns Houthi group’s targeting of Riyadh in Saudi Arabia - برق الإمارات",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQX1laY3JWaC1iV1hKU0xYSkp0bzNmYmQxRTJoOU0yTVpKOWU0bW5mSVJqNG1YQ3ZQQmdkcUpJV3F2czdPaDZMNXJ6TTdWWkZXQmFwQW4wZkhIa2R5VE1yaGRXc2pJQkh6NGROUk5IbTNOQnN6aEFUaC1NdURjLWVoVWZ4aXpfYjE4YXc3NmlfM3ZhQUctZFFFWnI3Zk01NV8yMU14QTlFQjRnTkJTWl9TRQ?oc=5",
+      "themes": [
+        "oil-geopolitics"
+      ],
+      "ts": 1798309291000
+    },
+    {
+      "id": "8fea7174d66616facb57b723b15fe795bcbaf083",
+      "title": "US Warship Off Cuba: What Two Saturday Strikes This Year Did to Oil, Stocks and Bitcoin - FinanceFeeds",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45UHA1THdkemxJNmh2cV84X2EwYWdsQlhpNlVjQXhUbHZaLV9tMC12X1Y4UlV4V3FkZU5PMWxnTjF5Y0dJMldhNlBWS0RraDBZakQtamhFRzNmQ3UyeEJyTzh3ckh1Y2pHMnhKWQ?oc=5",
+      "themes": [
+        "oil-geopolitics"
+      ],
+      "ts": 1798308451000
+    },
+    {
+      "id": "21ce427b53e3ce3a483434760007b9a2a38ade1b",
+      "title": "Riyadh under Fire as Houthi Missile Interception leaves 2 Women Dead, over 20 injured - Daily Pakistan",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUzJEdHJ0WTNuYW1EMmJmekFFaHJFdXJVUEswLUpNbFIxQWRmU0tGcmlyZk0tRWJJZFZ1LURRVUtlclAybE1nVlBxUjNHajdOMVdmQjhZdmtaNklhWVpBSnJOaERNcUs5Q3dHVUMxMzVTWmNneVJ6WS1oZ1d0azFQTWlYRHRfMzlnNHl4Wi1GbWxOTW1CZXQ1bm9yREgyc0FrSTFnQ0h6ejg2MlhnMW83d25md0JJdXpqWjg5WVJ2dFBkaVdCQ2NF?oc=5",
+      "themes": [
+        "oil-geopolitics"
+      ],
+      "ts": 1798305765000
+    },
+    {
       "id": "c6de11775f79db1dc4c314a93630af26686d0c32",
       "title": "China threatens retaliation over US chip export bill: Nvidia and ASML face fresh trade risks - Business Upturn",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOGMwNWtfMXpkcEhETy1YNzVYYUtrZ0szeUh3TzVpSVNYNElFSGtHUjF4ZjdvT3pWR29HRHh0SVlpcTdKYUdoZ0l4M1Uwck9aRlNGeFVTb01USjF0RF9icldzZzdCQWloQ1VwWXpReGtvRGp5b0RtWnNiUTdRMXlCMDhscm1JaW5QRkZQQkFySWJPSEF3OE15RHliX05JWFl4dkVkTk1BLUR2cEZ6VE9MNVNjbEx1LTdzRmxNbnFiZGRVRTJaNE9tNTVJdUdmVmFGTjE5eE5Daw?oc=5",
@@ -64,6 +127,25 @@
       "ts": 1798297236000
     },
     {
+      "id": "e653d228f1b3a8303259233d91a1af1c76b4cae8",
+      "title": "Hyperscaler Profits Are “Flowing Into the Microns and the Sandisks,” per Josh Brown. Their Capex Plans Are the Real Guidance - TIKR.com",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPR3NON1ppenZ5MWxqenNKcDl3SHVWUXVsTUU3R2x1ZDljSExXY1BUS3B3VEdJeXFVN0lpcHRtRFgxVnl3dGdJX2JET19Xa0tiQ1BfXzdIc2hyblMzTmxubW1hY2VJUDNPY1dVLTNoaVB5blIzdUFJTTI1dGlkdjA4b1dYcTJUQkNoSlBvRnp3M3I3VnBBSUhEODUxTU5zY0VLc2JnY2wxY1E4eHA4dk1saFNiRDlOVmhrYUl1YXJ2OElrZGIybDlaNkFLeE9IR0pBeXNWdC1SV2laRzl0MWpZ?oc=5",
+      "themes": [
+        "ai-spending",
+        "earnings"
+      ],
+      "ts": 1798297162000
+    },
+    {
+      "id": "bc0683fe3424e500f7ca84493ea28d274b3f1168",
+      "title": "Opinion: US Hyperscalers to Spend “Around $1.7 Trillion” in 2027, per Morgan Stanley’s Serena Tang. So Who Collects the Most? - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTjgwWDJrUlBXMlJUZHVDWVFHVFQ0RXRybDVwbHZpWml1bTY0YnhBUWtsVGRubG1qU2VTSHpGamx4d3lidWhYMlo1RzFkSjhSZmNRZlhmQXBnZTJwYllqRnc2OUc5MmNkdks5RzNiNmZpZTFZMU5hVWNRVVljQ0FXNUJhV0lWLUlzM3p6OU15enJQOHo3VWRZbklkSmVqZw?oc=5",
+      "themes": [
+        "ai-spending"
+      ],
+      "ts": 1798296630000
+    },
+    {
       "id": "ee98cb531052499305165e7722ac6b059acad64f",
       "title": "SpaceX: Scarcity Premium Is Fading; CapEx Risks Heighten Amid Tight Funding (NASDAQ:SPCX) - Seeking Alpha",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSktKbDVLZ3NuendJMGU4TTgtM2hqNlhYVDZCeHdnbk9XMnlPcW9ockdlRlpwNmt0eElfQ1pULWxVNXdtRW5mS1lHVzBEVDRVTzc3TmhBbG5GNXRPMlR0UEl0T3RQYkhEWFdKR1FjQ1hacXF3S1FKcVQxZTBfcDU3X3VsRHdnZC02d09McmdoWENQVE1uc3JVM3dPNkRHN285dnR6ZVh3NlBJc3dTWlhBaFdBalE?oc=5",
@@ -82,6 +164,24 @@
       "ts": 1798294500000
     },
     {
+      "id": "61798ded4abebe550581bcaa4044f4592fddce3d",
+      "title": "Update on gasoline and oil prices on December 26: Strong fluctuations - Laodong.vn",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVDg0dUhwOTJYM2pKNE9SRUYwZXYyY1FhT1k0S3cxc2EtZmhjMWZVcnBrOHVkcGo1dHZCN0JGUG1jc3owcDhiTmtwOWhHRTNHTEE1eFR2TFgxR0FvWkRaUmFsOHpnZS1qVHVNTnJHMi00dXFIWlU1Y21fNFpxUmFPV2NGNloxVWU0T2xTenFHSk0xX3VmZzJTVg?oc=5",
+      "themes": [
+        "oil-geopolitics"
+      ],
+      "ts": 1798294364000
+    },
+    {
+      "id": "3e9aa769e59accb9436b65359898f10d9dc67ff8",
+      "title": "The World Needs These Two Middle East Pipelines Now More Than Ever - tovima.com",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRV90ZG9STG9feW9QRXpkV3lnV1ZSNzVNUGFxaEhMN3B4eW5aNTFsalFsMVNpSEg4eTVtU2ljYlhaYndSazhJbEs3MGhtTndRdlN0OXNuU0VKM2xEdmc1SkpfeWhkX0VfYU80LUVSQ1llQkFNWUc1SHlLWGg4WEFCVXBiVnRReVpEWkM3QmhEcFdQMXVXYmhhQ2N30gGfAUFVX3lxTFBXeklxWUFCUDdxdUh0UWRQNkd2ZlZnTktKRDIwRGl2NURQNlJObE9ta2hhbkFJZ3F2YXp2U045a3E2NGZNLVIwc0VtNEZ1aFhEdC1SYTQ0c1JkY2RldldYRjFLMWZTdFNRLUs0MVV5a3A1VjlBLWVIelFzUVQ4elNjdmFYUDZNTUxoc3RJUHB0Z05RRXlWQ2F6ald6bmE2NA?oc=5",
+      "themes": [
+        "oil-geopolitics"
+      ],
+      "ts": 1798294006000
+    },
+    {
       "id": "0d706c6de14bd0768144300b75103a7ada3435fe",
       "title": "War on Iran, AI crash among five threats to global economy in 2027 - Howl.link",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9BVmlXcEJVYWtsMWNRaXRtSll5dWlicHE3d0ozclBlWVNGbGluckJvVDdtOHJmTnNRTmhB?oc=5",
@@ -98,6 +198,15 @@
         "oil-geopolitics"
       ],
       "ts": 1798289565000
+    },
+    {
+      "id": "08cd1fd1f01d53ce9d219dd4e4c59b56e3620f7a",
+      "title": "UAE bets on BRICS and Israel, Saudi Arabia hedges across the Middle East’s four clubs - IntelliNews",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMm9IeHdwcU9wdDlTRURjUXdlWkZCNzJrZ292SkVlTWxObFI0Mm1INXhKRlRaaEIzY3pOZTV6a3Y0NkM5MlN0UDJaWDVqVWVoOWpRTjhkWGZVWDVQbzN0QnBLUFBYaGVxYzM0bXlOT2Izbjk2M2taSWRfbUp6UGs1c2VndTNtdUJSQ3dESXhnY1FaX0YxSW1UQnN2T0U2TXI2dmlmZHd4TWxQbDFkZGJ2UzFB?oc=5",
+      "themes": [
+        "oil-geopolitics"
+      ],
+      "ts": 1798289500000
     },
     {
       "id": "a1db1467547e297e4ffa2957ed1e3c8882dfcce1",
@@ -173,6 +282,15 @@
       "ts": 1798282895000
     },
     {
+      "id": "c09f0795214ad00f6f6de6847b9e9fec1e4ff867",
+      "title": "Asian Markets Deliver Mixed Weekly Performance Despite Wall Street Rally; Hang Seng Advances While Nikkei Retreats - The Hawk",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOdVJfd0Y1dHZ1MVJ2TlgwXzFjNFQ3LWwybVltNXlBa3lnODZ3RFpKaW9Yb29STF9kRzhKMjl0N2xaX2JpZ0pQV2tFNVY0dldLbThoN3lIYnFiUFN2b19IVUxjN19PODlfTWI0a1JLSkpXWkpOdVdUOWplOFVVcldyXzl6XzM1VW9sMWwtQmY5TFpLQkdkQWpzZnhWZzNrZHJ5VFRxRkVzM2xkcnNRdE40QTR3dFBQeG1YOXZTQVQwaVd4MU1fbk83aXBiSE5TWU5jTjRTa1kwSGkxM0REWjY5d25XS1Q3SUo1TWY3NGFIQ0VLc0VhNG9OVGV3VzFJdzNQUjl6a1BsMA?oc=5",
+      "themes": [
+        "china-trade"
+      ],
+      "ts": 1798282893000
+    },
+    {
       "id": "c45dd31ced95af904adaba0956d16f917684bb05",
       "title": "Brent crude expected to average $82 per barrel in 2027 - Anadolu Ajansı",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY0dKM0hxUE4tcU1ja3MxRkdIcG5ab2U1MURZcS1lNEN4Z2FyUEVHTXEyajNsTE1tSTI2RzZOcG4xQThwRTVYWlFZeTZyOXBYSXRIMnFuMGZrWDhCdkUtU0d3RGxCeTJDZlNiM1M2VHozaWNLVkNJbkczYjQ0ZDYya2VxRG56azRkaWVGSU5Ya2dVWFRqMVJGNENMQdIBowFBVV95cUxPTEFfTk1qcktXeFdpaWx1ODNheDVOd3lsR1pONnR5eW5teEJ6Q2tFMHh4X2MyWTh2NUJlQzlDRVJCWUhCOGwxZW1NbEl3R2JKTjBLbUNqd1hVSGVmZnFFWkJROG93TDlaY0wzcHhjSHp5bjd1UFkwelRoRnp0Y1hiNk1OdXg4SDhJMVY3WW1RYUdIbGVkbDB1cnVEMkttbzdGMFhn?oc=5",
@@ -201,6 +319,15 @@
       "ts": 1798281100000
     },
     {
+      "id": "120944373de8331b3fae577d45a0e25a4b94885a",
+      "title": "Russia’s Sechin Says U.S. Companies Benefit From the Closure of the Strait of Hormuz - EnergyNow.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTE42Y0FZdEtIYTdNNDM2NlFtbjZmdUllZHUta1dOZ21HYTFnY2FTZzdKUlM4V214Ui1GTk9QX1R1ZC02MXBERW9BUFA3UUZzanZpaVFtUTN4YXpvcjB3dWxmUWZHX19ZUUswS3FaendKdjhBb3ZwNVRYT252VEp6ZldyUzNTQ1gycEp6ZGZQSHJqOXQwck9EZlA3OWZSZTV2TDFhUEducHZsRXhCcUdFR0tHTQ?oc=5",
+      "themes": [
+        "oil-geopolitics"
+      ],
+      "ts": 1798281052000
+    },
+    {
       "id": "8688ddb33a3c78bb35c3073ecbb31be70cd21790",
       "title": "Oil Prices Drop as Investors Weigh Potential Hormuz Deal Between Iran, Gulf States - EnergyNow",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWUVFbXlwMlkxTDJjOEZMcHFaNkNxamJzVFhhOUx2cEdQYzhVSVdKMHlmbzdfdUo5ZW1BRlhLXzR2bDVPU2FDYnAxSlpYMmVzYXBlYjVQeloyVXp2Rk1fTjJCcEpYMlYyeGRCSWRCSVVOeUw1UXZtbkxyWjZRSXB6Ym0tTllrTFBPMXZQaVR5STl0VTdGcGVaRkdwbWk0UVRxMW5qZnlFLWFDNERYNDZRSQ?oc=5",
@@ -208,6 +335,15 @@
         "oil-geopolitics"
       ],
       "ts": 1798278946000
+    },
+    {
+      "id": "fa62147fc62bbcfe65d715a9dd681b318c7ecd95",
+      "title": "Former SEC Chair Gary Gensler Warns AI Bubble Could Burst In Next 12-24 Months — ‘Stock Markets Usually Crest Before It’ - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYUY2aHEtdmRvRS12UFpaTzVJbUc5ZXFQNGt2VzlSMFM3WlNOckJRdUxxUGtVRElxN1ZBeDdVeWYxVmthc3FJTzg3VUNwcV9NV1BRTG50RzY3WFA1Z0duVjdhRXJYR1hzd0V4cXFuenVsekU1Um0xSU9iMEQ5ckkzX0F4SUhJSGhBUlVPMW9iSG1BWGRiblhReA?oc=5",
+      "themes": [
+        "ai-spending"
+      ],
+      "ts": 1798278288000
     },
     {
       "id": "75e930838b8c08e1cb7d3847eba5dade0ba57b40",
@@ -228,6 +364,15 @@
       "ts": 1798278240000
     },
     {
+      "id": "635ca631fa21afaaaf38dbe31d2a8f08ab015a87",
+      "title": "PERSPECTIVE: Iran War Risks Fracturing Saudi-Russia Oil Pact: Bousso - EnergyNow.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZWZMaWpsUTZWSmZsY1lja0VrMXNQVExaWXRDNGtsckt5MG1aeE9lUUM1X2FoOWdzX3ltSkhFbVRkUDVfZkhydXpubS12dmtJNHlNRndnakpQQno0VmdWUHJkWHlHWGUtYkxOdktjTWF5LXBoZC1mSG5fcjVZZVVPM0s0cGNXdC04UEZDaU81MDJLb1EwelU3bGY2MHh3UQ?oc=5",
+      "themes": [
+        "oil-geopolitics"
+      ],
+      "ts": 1798277652000
+    },
+    {
       "id": "4f056050d9ef4f8d0b07f9717929e052fdf1307f",
       "title": "Jubail tanker strike: fire put out after projectile hits vessel off Saudi Arabia - Oil & Gas Middle East",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9QYTMwYmlSX3VDMS1GUEVIMXVlMWtvdTMwa1h1VEtMdXpSVDhGMHd6djY0MUdSRHE2US1QZmFieHhpTWVzNDdPSWhpbV8zcHpMUU15b2xNV0NLc1JodEZFWHdmU0MxYlRpZ0xNUGZB?oc=5",
@@ -235,6 +380,15 @@
         "oil-geopolitics"
       ],
       "ts": 1798276500000
+    },
+    {
+      "id": "d3170788ff0ed18df4b676cf284a84e87cbe97ec",
+      "title": "Why does Iran unrest trigger oil price swings? - New Age BD",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrU21MLVVwNWREZm0zQmlieC1ENGtyMTVabFBMaDhkS3p1VmhzTEljQXZxWU9yQUFlTkxMclNwZ3BJWl9IY1FvMW5EWFY5V0NWV2FFQ1IwWTd5cWt6dXhOZ1JEdG9lY3pFNkZQTDZxT2ZMNllKWXk2Yjdn?oc=5",
+      "themes": [
+        "oil-geopolitics"
+      ],
+      "ts": 1798275808000
     },
     {
       "id": "4d234de157becaa765632d8bf0cad292cc41accf",
@@ -274,6 +428,15 @@
       "ts": 1798268786000
     },
     {
+      "id": "25c65ae36f108cf1a21cb39cac900ff83efb03b1",
+      "title": "Discount on Western Canada Select Widens as US Crude Soars - EnergyNow",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYlpNQXNjRDBUUU0yVVVuMXpVZmtNT3JUXzI3UnB5ejJoa3ZDeXVVcVVRV2lUeTk0R3Q3c3RRcV9tM0Z5NWNsQ2wtR2IxTmp0RWRsQzJZcFZ1SXJjQnMxcXlpUEVrSmk4ZGg4TUN6MWVrYko0WWtMWEZyUVZIS3A1azdERVdzaDlqT25wMnNwVTZXUQ?oc=5",
+      "themes": [
+        "oil-geopolitics"
+      ],
+      "ts": 1798268651000
+    },
+    {
       "id": "cd5243def2ad6bef4641af5b3c2886a3d339b43c",
       "title": "Review 2026: what comes next for AI stocks after the capex reckoning - Invezz",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX1VjRGRxenBQVTJKVEdZOUs1NFRWT2FoWXp1ejhTR0U0RU92ejJ0X3d4MWNSa3NNLUEyS2lldHN6ZkZPMDBWNkdDS0xEWjN0SXJqYTNMLVZlVThOMm9kUVZIUF9rbHVFS1hXZ1hnS2Rqa1pibDF3WHZZZzZjNnlpZjNmek5sUnQ0YzlaN0NIVFBsbXg3VGlFYXM4UGZham1Cb3JB?oc=5",
@@ -281,6 +444,15 @@
         "ai-spending"
       ],
       "ts": 1798267952000
+    },
+    {
+      "id": "3e174a96080a6fda8530fea5bcd5c559a65bd12b",
+      "title": "China Stock Markets Falter on Concerns About Tighter US Chip-Export Controls - www.citynewsservice.cn",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQ2dxa1RVNXN4dWJhVW5NWHFSVEpvQ0FHbDNVTXpHU0tSTkF4UWp2Z1gwUGMxV2RfamxOUjA0LV9YVVliRkFmc002LTR1Q24ydkNSVTdId0NCTjdpTDd1VkhuakZkUHE4SzR1TnFmMkNVUmZ0a2R1UTlZQ2JkaU9lOHIyYXRDM3gxVERjUkNIQmF6M1BMejl1VG9zdm4zTWhRNFpkdTVuRFN2dnVZalhTWkRqX0s3Rm9uRjVUYjc4b0xXcjMtZUFORHI5VVNLR00tVVRBY29LTTZrVk1BQkg0?oc=5",
+      "themes": [
+        "china-trade"
+      ],
+      "ts": 1798267448000
     },
     {
       "id": "c7eada4df3deb78f19d77a279ad2000065581998",
@@ -562,6 +734,15 @@
         "rates-inflation"
       ],
       "ts": 1798233107000
+    },
+    {
+      "id": "f3a5d98492cff96f98168ad87af47957893ca0f1",
+      "title": "Oil steady as Iran fears ease; crude set for 40% annual gain | Gulf Times - Gulf Times",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWVA0YTNjSHV4VHoyc0JMbi1hLU9kUHBuaFN5cDhMenhyeTVERTJCQ3VONVdUWGtQaWZBLTZmeW1vN0pKTmlEZXRndWpYNmVTVFlocnFBbjlVc0JiNG1sU3NxMWZELW1Jck4tZk54MjhiYzZsVVhyMGItc245MkhnLWVEcTdNUU5JQzB6SGJSZkVzV0dpZG1wSDdxTkFld2JFeGpLN09ybHg0LWJNb3fSAbMBQVVfeXFMTlpjSVlMSmRjLVNjS2FxMFBTVFUzdDM5TzhYQTN2SFJxX09tWG9wSGpsbW9CS2xEeVhZWjZVbklJV1NkaDcwSEtPU2oxT0k1MklNcDVHV0lsTW9fX2pNTzROLTBxRzhqVDhObFl1Sm9ObjhTcV9tOWVjTXUxX0pkbHpJRlBJRUJHdEFHOW8wMUUxSkhCSWNvYXpRSFZTM21rVUU1eHAyUnp5UURHODN3ekxPekk?oc=5",
+      "themes": [
+        "oil-geopolitics"
+      ],
+      "ts": 1798232400000
     },
     {
       "id": "d0c15b0730f75775154f6b10da2cc817c8c4e7f9",
@@ -4015,314 +4196,6 @@
         "rates-inflation"
       ],
       "ts": 1798059619000
-    },
-    {
-      "id": "3ba5cc6ce45a965c5779bddb7b6568c7039a8384",
-      "title": "Oil markets reverse gains as Trump signals restraint on Iran - Oil & Gas 360",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMURTSjFWMDRPRlp0ODA5cHhTUEVXaWhJdWJTTzNYTVp1MWwxU3ltZnB1TGpFdEppMURfRlo4RzJIR2xTQ3dTTkdPNEpBSGI4NWZPTGR0V1FXTjZfbHpua0VkM0FfUkhjREpEbV9iYmhBQWlCY2FsN3JUbWZaYk9VaUs0S2laZU5hR3J2OXBMRk55RHhx?oc=5",
-      "themes": [
-        "oil-geopolitics"
-      ],
-      "ts": 1798059160000
-    },
-    {
-      "id": "00bb1581224f50996ef9db5edc172249a070b163",
-      "title": "Brent Crude Price: $90.65 Close as Tankers Are Hit Off Iraq - globaloilshock.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZk5MYXJKZENab1VHWkFvVHM4R0dnLUt6Qk5fSjJOQmd4Qk5nQ1pxcW5IaEh0TkJRc2d0TkVnWDhlWWZMX3E3QmoxbmlQYXlzclUyVTZMZjI3VC1mNWxhTzVyLTNOTHpLa2tZZjRqbkZjX0ZVY0tKREFmd2ZFN0ViMm85YjJmdzIyN1ZPWE0xOW5wYUx1ZVlrdHZRVQ?oc=5",
-      "themes": [
-        "oil-geopolitics"
-      ],
-      "ts": 1798058880000
-    },
-    {
-      "id": "c9216d54d485b83060ca40cabf921bed92548eba",
-      "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts - Livemint",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPLUxQeERNd09aZEQ0TkFYN0Y0ZG9jSE9jNDdHd3ZHRHd5MlU4VnNRYmpUM1RKWXB1aEx4QWNBZ3RMd01aam5PTTVPdmNuYUsxNVNsYks2T2VmaHZvT3BSaEVyaHlScmwzNmN4bTMwZThlZGVPTlRsT0EzRzJFRmNsVUxNNHlsTl81SjdidzRORTJjZjg0Z3J0Mm9xNE9NLTZKRzRCa1R1VC1RTFRKeV9qTTBB0gG3AUFVX3lxTFBOZVM3enJWcm9Jb29RUTcxY2hlMjZwZXNPZmx3dE5LQk5WR1Y2TkFKRmV2ZTh5RGtTWUh2anMyU3BydVVFN2hNWG8tdE44d3J6V1RnRXlyLUphMTd1cE44YWtsUk1LUWd3UXZNT2RETHphQmIxRDNqbzdzY2c4NlhfaHEwcENoUXpqNDdIVFpCNkJaZWxadVR5QjNiQktGdkY1ZHFhMG5OTTNXTWtUSnNKLWhqblpIUQ?oc=5",
-      "themes": [
-        "rates-inflation"
-      ],
-      "ts": 1798058818000
-    },
-    {
-      "id": "3f83fc1eb6bedf61147a257677f5fc877b862f4c",
-      "title": "Treasuries Steady as Traders Await Release of PCE Inflation Data - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQzlNMGxoOU9qWVFlWWR1NU5LYTVBaXNRcnpLNnc5YmdZci0xM3hKWWNlMU84UXhPa0lEX05lTnRrUE5FS3c3S2RBVHV3dGZqVWxhOFI4dGJIVlQyTlc1UFhHV1JwQWhwNGp4b0RsTUZidlNMQTNPQmN3T0FVUFZkYldaMTZYRVh1T2RORmk3bFVvVmNNUE15amZTcDJuSzV2YktlOHUyNExabE9XY1dSeWk3MWtDdw?oc=5",
-      "themes": [
-        "rates-inflation"
-      ],
-      "ts": 1798058548000
-    },
-    {
-      "id": "6bc6779228dc9d494a2a107726240fe4ee31fc95",
-      "title": "Asia's fuel oil supply could recover in early 2027 - energynews.pro",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAyLUJPSy1MZTVJaUpJTGFyYnlRT1ZNY3pQTVRFQm8xNUYxeFdJMVM3RC1SVWVHVU9vY3pISU1udWlmdFc5UGJ4QXkyUWlQUndWQkw4SEJvbmhuTUtwc2tDeXJJR2Q0QWZnSC04bGlLdXlQRXRKWnBHRXhITjc?oc=5",
-      "themes": [
-        "oil-geopolitics"
-      ],
-      "ts": 1798058097000
-    },
-    {
-      "id": "bcb79750728de20d3fd4f76dd98514f33b140df2",
-      "title": "Evening digest: Oil prices slide, China plans rare earth restrictions - Invezz",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcmozQktjeEZBOGhsQlpoM1BfTFF0dDZjSVo1MlJ4R21MSUh3ZU1rZ1VXa0Nia1Jvb1FDRERUTEZTVVZEb0pBdVI3X2hUcWVJUWhMM1l1S2VuWTR4Zkt4YmNmaDZZbGNqUkJITDhEenkwZXNiVGV3U08wTVVWZEJpSklEcVB5TjZ5VEtXTXJMNVV6VjZkdnFhVWhIX3d4N1E1aUdjb1hLTmZidw?oc=5",
-      "themes": [
-        "oil-geopolitics",
-        "china-trade"
-      ],
-      "ts": 1798057399000
-    },
-    {
-      "id": "a4bedaf6077d7852dcd4ae8fdad150bb75c8f35e",
-      "title": "Shares rise in Asia, inflation and Nvidia remain a risk - DD News",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdTF2TnRycl9BeUhzSDFkWnE3eVBEXzZWTnp6bDdVX1lkdG9SRXpzS1hQRDFycWZtQ2N6M2tWMW50XzZ1Q1M4MllBMzRuYldDV1F3cDlpZnR2amdCWGNhcGpsV01TUExhVHU5VzIxUWdrNFZ3YlZqcUM0Y1VkSmlUUTc5WEpuRjA?oc=5",
-      "themes": [
-        "rates-inflation"
-      ],
-      "ts": 1798055764000
-    },
-    {
-      "id": "fa28ad39e1c7671129312b9ec90a87f2db7e386f",
-      "title": "Evening digest: Oil prices slide, China plans rare earth restrictions - Invezz",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTmdjdnlMei1aY1NYeFI0TDVmd0lBMnNIVm0wMVlodVluYjJudm54MDRNZ3ZXUTlJVTlfMFl4bHdlZzFVMEtoMC1uUWxSZHJMZm93emhCTWl6RzFLbzdRUHMyc242VzhfRk50V2UwYjJXZmdGcXFNdXhpcUE2aXZwMnhScW9EOTlDNFR4WEVQMllHMThoUzVtX2hUU05hLUluX3o3N3pB?oc=5",
-      "themes": [
-        "oil-geopolitics",
-        "china-trade"
-      ],
-      "ts": 1798055694000
-    },
-    {
-      "id": "f1f91d5239d62ed9e43173f197ddf42b0a8420e7",
-      "title": "73% of Investors Expect AI Spending to Peak by 2028. Should You Sell Nvidia, Microsoft, or Oracle Stock? - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNV01QLUN0cXpwREhzV1ZSR1QxN3NCcU8wWjhQcGU4cEh3Skg4elJRWldjZ0ZHdHc4d19QVTlwM2xoQ3RXUmlNcEpQTG9iUmtLWXdGOXl1S0l5ekZMVTgtMVRQS00xdUdvekwyQV93U1VkUXZfeUZzQjlaUjZ1XzZPdW5GODFOOVBNVTJveGcxa01JXzdDQXczNkJuemFPOTN1S2NPeHFsMmtOcVNWVFAyTmpFdEdhNzV2SS1qNXF5dmJDRDNLbF9GV3p2SG05bmVjSGRCbmdmSWJrZ3pIN1o5d0hXYUw3Z1pXRzNFdVRkNGJoNEc0OGtGSWY2Qlp1bV9DU25Dd1l5RkhLN0JFUzR4LUJ3SQ?oc=5",
-      "themes": [
-        "ai-spending"
-      ],
-      "ts": 1798055432000
-    },
-    {
-      "id": "951d3a30da8a612e7c3d80f5c88c935e4e0d84eb",
-      "title": "Monthly US PCE inflation slows in November, but price pressures remain elevated - WKZO",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcWZvS1pyclEtc0QxbVg4dGNMYUMyM1ZQNWlEcE1sbVdUSTc4YllFMmh3OHdZZS1FVC1EQWttM1g4ODh1VTI4SWliYmY0ZkY1QmdjZnMwV3FiOEJsd2Y5QUtZRENvdHhzeWpXVTNMd240dndNTmJnWnQtQmlBcDZUdlJsRjhfdw?oc=5",
-      "themes": [
-        "rates-inflation"
-      ],
-      "ts": 1798054666000
-    },
-    {
-      "id": "c1b5e3e597cd531aa81a689fd4823dc0c6128592",
-      "title": "US Treasury yields advance as inflation data keeps hike bets intact - Livemint",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMDVEZ2FZeVZyZWMtUjJtdzFBOTBTR0Y1RHhnMGRJOHdoUThJMlgtVEc2MUlORDJudkVEbE8wRVlXNEpWRjZ3a1F5emFRWnRQRF9OVlBhbkg3Z0tsazNSc2hFMWQzWFBhaHNLSVBGYlozNkI0LWVnUTZCT29PTnZqZDNtLVhxZW9TRXEtWWZEcXlWT3l3RHBZdXdyZmxBb0FNTkJSUmpOTks5Z0RCMEJfaVY2UFl1N2hFdkJR0gHAAUFVX3lxTFBoR2cybXM1dFNtYXFEZi1WbWxSeEpMUmRjOUVlT0Nib3RPSi1RekMwT2FjTjR0UHFVLS1NME1TX1hJWFEwQnpoS09pUW53b3UxVzFJQW1PdHUxMElabVU3QzFSeVREblBwWXpkTEpYbEJoa2IxVkF3SXpNQzNnWWtCRFlfSVBCUHJvcVFOeTRvaUxiMjZNaDI0a1NzZEloQlo2TVE3UGdYZktydkRPSGpDYk9qRjNaRVNSRkh1M3pRUw?oc=5",
-      "themes": [
-        "rates-inflation"
-      ],
-      "ts": 1798054598000
-    },
-    {
-      "id": "76c6b032da46ef69a9f1656706dd7fd840844dea",
-      "title": "Oil Slides as Trump Rules Out Immediate Iran Strike; Stronger Dollar, Inventory Build Add Pressure - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9STUN6czFyTEk3VTQ0SFh2WjBVcGlidnpuZjlySEk2aDU5S2R4d0hiX09FRmFfS3VEZ3ZDNVA2SmZjMWo4ZU1QTFpBSGZGRUg2Z0oxRGtwaGt3Sk8tSEVJTXpfWGRueU4zM0IwVEY4SmFJQmwzQnc?oc=5",
-      "themes": [
-        "oil-geopolitics"
-      ],
-      "ts": 1798054500000
-    },
-    {
-      "id": "df91c7c980240eccc56dbdc1f3bc7bfb87e417f5",
-      "title": "CapEx per share of Express Kenya Ltd Rights Issue 26 For Rg shares (Nil Paid) – NSEKE:XPRS.R0000 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVXFVNEVXTHJ2OEVzbktTc2dKdjh0TUJDWGdlRldsRWJuUktRc3dlYWRkTGZIQ1hadkt3S0Z5ZVRJWlIwdVZPR1dxN1U2bkJBYWpTYVZyZGI5ZjhPYW9sVG5JRkM0SnZZeXR4STJFeTE5aG1VdG5tOC0xQmpIY0ZoYUZ3dVR4ZTFWZ0JnZVg1TndmemYtalEycWQxMnZLdnRvUDl4cg?oc=5",
-      "themes": [
-        "ai-spending"
-      ],
-      "ts": 1798052609000
-    },
-    {
-      "id": "2ac9f2a3abf6259bd3f22239d26108521c49301a",
-      "title": "Opinion: 2028 AI Capex Reaches $2 Trillion or “Goes Down to 1 Trillion,” per Sonu Varghese. Nvidia Needs $2 Trillion - TIKR.com",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcmI1LU0zWWtpYWRQbG1ac1lrMjg3UmxDcHFqOVYxSFlTWVBpMFJUVXd2c29PVlE1cVl0Z1N3U3k0SHpCWU1KOTIwd1llNXBjMlZRUzIxcXY0em41SE1peXVRU010Zmw2Y1dzSTByRzhiMmRxN0RaMll5REcxSS1nRl9MNGhFQUpvWEVuNlZGZDJSRHg5WnhTUmpleE9iOFNsTjNKZ2xfc2tNMzdwUWxZYmwyZ2FkWDB0OHJSbkNWUDJocW01Um1VRHdDdEtORW1LSlE?oc=5",
-      "themes": [
-        "ai-spending"
-      ],
-      "ts": 1798052454000
-    },
-    {
-      "id": "3c28e4796204996a82065e33ae265ef7c87e8934",
-      "title": "Piper Sandler Sees Sub-6% Mortgage Path if AI Boom Cools - JournalArta",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSzdJMTdFd1k1TFg1cjZIU3c0a1ZpdzJvN05lRGZ0RVNtQmZJeVlIWWRjUDdXc254LURlR1pzSEdhR0hBUjBFd1lsMVJ1YlR4Mjh6d29vZDk5QUExSmVDZUo2MW0wVFh4NThsUG1JaW9RckhDM215enoxeHJqaGJLQ09UNGlsMXZGTDUtdWR6ZjVrWUxPM2lOVU1Wc3M3SmxUUno5Q3JWYi1fLXRnV3NOTmczM2pQbDlWTWJn?oc=5",
-      "themes": [
-        "ai-spending"
-      ],
-      "ts": 1798051894000
-    },
-    {
-      "id": "e350f3376a80aa6e3bc7daa74dfa70ffd561b85d",
-      "title": "Stock Market Today: S&P 500 Gains as Rare Earth Miners Rally; Inflation Refuses to Cool - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRUc1MnJEaGttWmhoQnBKNHJrMnc2VnNCOEV6Yk1nUlRueURQLUhaZnk5TlZGVmlIa3h0a21QR0dsLUpJb0VlczJZQkpkMm14UUV3MklSQklRZ01IcGVBbTVQT0t5N0hSWkw1cV9VTkk4U28xU1dCcmlIbU44VGVwNGF3bDBZLWl0Y0FTcGtuVDdHLXcxTS10bHVkOWVwRUJHdXk0OTMxd1M1eVcyaFZtQUFiUzA?oc=5",
-      "themes": [
-        "rates-inflation"
-      ],
-      "ts": 1798051872000
-    },
-    {
-      "id": "9a9e4d98ec9f4527fe174025fea852d62530641d",
-      "title": "Are oil companies profiting from the Iran war? Experts explain - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUV9YajZLcHUxLVFKVzBCLW41WS1vUGNuankwUmtqMWhRVEFLY3pxZmVCN3dMNUpIZlViQnR1dDVRazdxdExGelJnbjZfWFNVVEM4Q01KZjV3ZEM3UElMd3Z3bm52Nl9yck9FNWhBWXBLMGJMZ3ZhR1dNMmpyUFZqQWhHaDduNk9hWGxmaDY5ZlJiYzVQcnlRNEhXbjXSAaIBQVVfeXFMTjR2MEhxN0ROWG5zR0FWbGdCMHptdG5UVG10dmZwVE94S2xEdzdJeVJEeDBTaXNGbk4yWEF3bnIzUENPSzZJcnZoRzhJQUFRMk45VTB2aWVhMEdoa0ZlWExDcklnU0hpdkgya0hCLXczOU01aTEzci1Qb1pFY0hMMTJ4cVhabDRSM3dPU0xkc3RKV3B5RG9ZYl8wbkEyQVVYaDJB?oc=5",
-      "themes": [
-        "oil-geopolitics"
-      ],
-      "ts": 1798051439000
-    },
-    {
-      "id": "6c5bac2d1a182f3a64cecf616da486ae26e6c574",
-      "title": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated - The Mighty 790 KFGO",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYW5US2JGQjl0X0RSZ1JkTHRwa3lmS0psREZhS0c5Zk5QUFlxUW1VWmd4WTRfb0ZxRjZtSkVRYnJUcDg2bVBjV3JPYlZFZjVQOXcxV1JVZzJUdDZsZTlOdXRaOFJYZlZCNzJGU2tEcTVBSVpDaWlfaFNWenR0Nm5QdnJQVTkwdw?oc=5",
-      "themes": [
-        "rates-inflation"
-      ],
-      "ts": 1798051334000
-    },
-    {
-      "id": "9e49e19ce9c89388b633346467b88a12dcfe6acb",
-      "title": "FOMO Is Not a Strategy: Bricken's Edwin Mata on AI Spending, Hard Assets and Tokenization - MonitorDaily",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaVcyRHBiN0c4UWFRbmo3NVk1N1NON0ItZDE0XzZaTnUyb3J0RHk3aWdwMmFRQXVLcmh6c3VOWktaRzBGVkJZTmdFcVQ0dUpaSW52T21FejB0U1JwaTlHZjlKWjVmYmVnSmR0Y0lWdl8tSjhHQVNLVS1iWUdOZkhIdzJ5OW4yQnA4YW9VX1VsN0MyeHYzd2tHVm9jMmg0dHl0ZkJ2c2l0SzFBSjRZeGV6VGpVSFBVRE9CNFBXM19iaW1GUQ?oc=5",
-      "themes": [
-        "ai-spending"
-      ],
-      "ts": 1798051257000
-    },
-    {
-      "id": "c5695159d19e07f6b1730d9d0b2028b6c481bd78",
-      "title": "Doubts Over AI Capex Durability Pressured MKS (MKSI) - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNODBfc2oyYjBGZThONk1KeWVZVmFSSkpLOGF0VEgwY0c0YlJ3Nm9YV1pVVGJHSWNfaTgxMmV4UHQ2ck1DSUVCTElWUWFrd3hNNm5KQk9FVUw3dzZ3MmJpelJQMjhLaHhBSk1HSm1lT3BSRk1aYTM1SDVMdDdvT0lINm5CbUZTelllQ1ktNnRPYm1jTW1DYUww?oc=5",
-      "themes": [
-        "ai-spending"
-      ],
-      "ts": 1798051197000
-    },
-    {
-      "id": "4acc84b89f091fa2d18b6c7899c0548b20c65331",
-      "title": "Hang Seng rises 1.6% as Tencent leads internet stocks higher while AI hardware shares fall - International Business Times",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56TjB0N2Y2QVFFWFVDa0Y4aGFNRFdBQ2I1c1NtWE9TWFg1d0VEZzJpVWluVEQ1ZXU2LXFtR3BWbHNLNV9tak9KRGFuc1FzdjV5OW1yTzJkRVNmUWN0dVpsTG82NDh5UzBmd3lUSXlB?oc=5",
-      "themes": [
-        "china-trade"
-      ],
-      "ts": 1798051119000
-    },
-    {
-      "id": "1e5b196edcb8982caad010fcffcb9f460e0fa810",
-      "title": "Why Alphabet And Meta’s Cash Matters In AI Spending - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONEl0eEpNZjMzcHYtMVRuM21Id1lSSUxHZm5sQnpHYV94NjlwcEt6RkFYa3RiaWVTTnZONEZjWTZZcXZJbllHc0RrRGN4Snd2ajgwSjBpQTdjUlVjN1VWTFVpYjZuYXo2VlU1Y25EaWlkd21LRFRYR1FlVVdGLVdteEhyOA?oc=5",
-      "themes": [
-        "ai-spending"
-      ],
-      "ts": 1798050849000
-    },
-    {
-      "id": "31314d43782fc654a2a3b51b347a2cf56cbb1daa",
-      "title": "Applied Materials (AMAT): AI Spending Digestion Fears Pressure Chip Fabrication Equipment Manufacturers - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQjY3Nkw0cnZ1SmlSREt0c1JJWkxTTWVydjdhQXF2OEN2NVhMY2lBc3Fvd2djbzNGWnNWajlWMFYtS2NrWEJDVmhGdGxZU0ptVG1INVUxSUNKZ2tQM1FHQkt5OTVFYjJCbjNFUW5IeGhfa3hkSlZEWmx6OEhjdDJ5Q3dpOVVHTEhJT0RrenBWbnZ4ejZqaDVaYnBPcw?oc=5",
-      "themes": [
-        "ai-spending"
-      ],
-      "ts": 1798050523000
-    },
-    {
-      "id": "d981ed89bd0fb608ee21db46c9bb9c1177c2ec6e",
-      "title": "CapEx per share of Guoco Group Limited Unsponsored ADR – FWB:GUO0 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNV0xNMEpKLWJJcnhHNnpwUzJPWWVmMzRoNzFWZFh3VVE5TTRVSnRqTzc1czVWVUYyc2d5aTVYS1FRQlJBdldSdko0d0dDTGNoVDZNU0puWW5ya05KVDBTS1FXU3VQWTR2ckR0RU9fUVVPTjJ5ZzdnWFFRTFNESDBUT19QdFFDMHBoQmttX1JKTFR1YW5yUWFRTk13?oc=5",
-      "themes": [
-        "ai-spending"
-      ],
-      "ts": 1798048858000
-    },
-    {
-      "id": "94d7f2d1072fade99c8e9102fdcb1d51655b55ae",
-      "title": "NVIDIA Corporation (NVDA) Expects Revenue Growth to Remain Strong as AI Spending Continues - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa2NhTUZEN1ZLTGtob3gyZDNoUTZzelJ6VFJiX3BOTFpiVm4zMEVOd3BqVThoQ0V0b1VVTTBuQkFTdUpnY0I3MjBkUEhTWTdHcHFUMWNmZGFuUk1sV19fbDFMTTlkVDN5clN0UzZkTnJxLWtzRGt0SjRFLWpMV1J1ZUdkc25CdGZsdDJlclVwbVh2SEFnZW5JRVJTVXR5NnBDM3J3RjR3?oc=5",
-      "themes": [
-        "ai-spending"
-      ],
-      "ts": 1798047621000
-    },
-    {
-      "id": "6b9392ff9eaf21861a90be8eacd1470471e2923d",
-      "title": "Stock Market Today: Dow and S&P 500 Edge Higher as Oil Prices Slide - JournalArta",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWWxDZVE3WExzazJ6Z3o4aWxmNEZOR1ZNVXdOWE9Zd05NZ0t2ZmVCa1lPd3pEWGFLSlp2REdNRzlDOG96YUJrendJU1RZeDM4d01PYUQ2RlFWVHpQZkJLOGgyUk1RejlSeWxLVFJUNjBQQ3Y4RW44cy1COTNJVFFITWhVMU9KdlhuYTg2b1FvVmJQWDFLR1luOFg2cnBaclVZaE1KbEhJTQ?oc=5",
-      "themes": [
-        "oil-geopolitics"
-      ],
-      "ts": 1798047552000
-    },
-    {
-      "id": "04d8ee20d3c2c47fce5a23599a498e639bac0fb9",
-      "title": "Oil prices drop about 3% after Trump rules out immediate military action against Iran - The Korea Times",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbkpkbE1sa3Y4RXI1QWR0Nk13Ym5XQWJCd1d1R1NQdURZcHI5WFZMUUZPLU15c2dVWEdwTjB5UEpSaW1fX2FHT2twMlZzZWpQNk9TaUh3cGRDV2t4aFprYTNCNTJvb2xrc3QxVzJEMUtrVjF5TmRTMHRlZmx5bzZYMUZjai1jM0RzWE9fSUhyUURtX29CTnIydEp4bC0yQjR5bk5tZnlKMDM5a3BhSU5fT2J5UW9OUHFhQkd0LU1nNDY5RUFyWFc40gHMAUFVX3lxTE9iNWpBcmVnVksxTUNFckh2eUxtcWRrbXRnTHRpT184QnMwd0RROEY0eTVOUXpwM2NhNjVqZFRsY0I2U2IzRHRFV1FLd3lEVWtjZEVDU3Q4TFpraHlfWFgxSjlQRnlLSXJ2WGFvengyWGJSd3VRNVNILUs2bkZDMFVnZ2FLY0tscFV6S2pmMFpCNElLemZMcm50R1ZGRFE4WHpvUnVfQ2h1M3Z2amhEWXBZejBBbnBPanNrR0dva0xpQ3E5SWNiZU12VlI2bA?oc=5",
-      "themes": [
-        "oil-geopolitics"
-      ],
-      "ts": 1798047540000
-    },
-    {
-      "id": "f89c8c3821b97ba9da3e763b1d545610de81b41e",
-      "title": "Trump Downplays Iran Strike Plans, U.S. Crude Inventories Unexpectedly Rise; Brent and WTI Both Fall More Than 3% - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1M3B1LUl4aG9SVmpGZThNOE9JNEtDQ3VESkh0MmcwT29OcU5RZzJIU2JpalNlMnZsb0JNSFFoT3dGOEg1alFwOFpjbk5ZV2l6RVpUXzcwbHZwbTR0Q2VDLWlscFhvakNhSmp3ZXBtLTU5OWVqb0E?oc=5",
-      "themes": [
-        "oil-geopolitics"
-      ],
-      "ts": 1798047300000
-    },
-    {
-      "id": "0e26b904a9dc9563b15151ff09cc0d881e358758",
-      "title": "Oracle AI Spending Slashes Larry Ellison Fortune by 86 Billion - Peradaban.id",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wSzBKSVNPMzdxUk9WYmg4WGFheFVzU0VGbUt2Y1BXcVVYWFJSVDQxNmVQUVNpelp5SXVnQmdFZ1dDOWtWYWQtNk1mRXk5djRwZVQ5MnAtSTBheTFCWmlXb1g4Wkg4eU11aEE?oc=5",
-      "themes": [
-        "ai-spending"
-      ],
-      "ts": 1798047180000
-    },
-    {
-      "id": "9d0b8268417e3d8b9a1b12e343b22bdd172accc8",
-      "title": "Oracle AI Spending Cuts Larry Ellison Fortune by 86 Billion - cwibc.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rMGVJSVE4Q09kQ2piZkpZRDZvOGdsM2hjNGZEbnZvRm5mQ1RNUXpWQ0R4cXd2WWlhWHgwMlc3bGFndXhzdHVNSFlkdllqQ0VOdUJTeEhDUWhGUlFLb3JsNVRIejdTaWVF?oc=5",
-      "themes": [
-        "ai-spending"
-      ],
-      "ts": 1798047180000
-    },
-    {
-      "id": "8228bf55ea846745cc52f380abdfc518e28d42df",
-      "title": "Oil prices drop about 3% after Trump rules out immediate military action against Iran - Euronext Markets: Real-time Stock Market Data | live",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcEdIMnFIcG1QZHoxX1MwbDN4M1RzX19MaktFT1BJRFNwZ005LTVRTmo2QVRNenVIYjR2eTJGa0xEbTZsM1JyWWM1dGVqVXVfcFVCc0s3N0hEWmVNYWhSSnQ0a29jNVlQaXRESmZpWHZTcWRIY0dBYTNKQlpkZ3JId0V6MWhuVS1EaVRIS0MzUlZ4NFFPQmZ0Y0xocmVtS3lsS09TOUNtanpYYjZlZ2dSWHhDN1ZhcDdfWjhyVkZRUXIzUi1HUGw4?oc=5",
-      "themes": [
-        "oil-geopolitics"
-      ],
-      "ts": 1798046862000
-    },
-    {
-      "id": "66c36d20246edfe22bb2a5653e173fd2d81f0b8b",
-      "title": "Core PCE Surges to Three-Year High; Taiwan Index Futures Night Session Rises 397 Points Against the Trend as Philadelphia Semiconductor Index Weakens - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDVTR6WWdhRmVvU0FsNWdXWHowTnBoUDNxYkpKVGRwaXNIVmc2bXVvTk51bWhvTVpFZU9QQ2dnQV9jTWFaX2I0RkVMdE91VlBSMmd1OElkTnhHYm9NZ3g0aHVQYUhzRS0xNFFzOGZUNXp0WHk0MVE?oc=5",
-      "themes": [
-        "rates-inflation"
-      ],
-      "ts": 1798046700000
-    },
-    {
-      "id": "5d7951c0dc6bdf9bc9d2ef7b78fd51586576771f",
-      "title": "Amazon Stock's 2027 Debates Focus On Agentic Shopping, AI Spending - Investor's Business Daily",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWEFDRlRQbDE3VDYzMENpZkRESE0zY2l2eU9RTGFZbE9VMjZUZkpRYVZ4eFRSQUdfYkJtT1V1VDdTeFF3c3hyWlFIYllaX3VQS3MwU2lrMzJ6aG5UejcxNkFRTlBqY1ItczhLU1BTaFBSOFI5Qzdscm15bkNEQXBXVmcwLXo?oc=5",
-      "themes": [
-        "ai-spending"
-      ],
-      "ts": 1798046160000
-    },
-    {
-      "id": "6ff616b8cb5113169f257432fca6bb2e8290fb1c",
-      "title": "Amazon Stock Slips After Strong Run as Investors Weigh AWS Backlog of $578 Billion Against Heavy AI Spending - International Business Times Australia",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5uWk1PSDdualRyMHVnS1Z3X1NkSEZzd0hBVl9TVDFveE9hYVJSaXhsNDRLTm9HOGNkODMxWHY3WnRWSF9jNlZaalQxUlpRYjhRR2o3djlJVDFrNDZCWnMzLW12djloQmxPQXl6QW11MVhldlA2UUhSbEJoMlI?oc=5",
-      "themes": [
-        "ai-spending"
-      ],
-      "ts": 1798045764000
     }
   ]
 }
