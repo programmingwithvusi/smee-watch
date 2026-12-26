@@ -302,7 +302,9 @@
     "86f561445cfeed8ea16af75f033e7c5de37d17c4": 1798290321521
   },
   "alerted": {},
-  "failures": {},
+  "failures": {
+    "en: ASML Dutch government": 1
+  },
   "seeded": {
     "en: ASML export controls": 1790378328290,
     "en: ASML Dutch government": 1790378328290,
