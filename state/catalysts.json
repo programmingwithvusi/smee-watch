@@ -308,11 +308,7 @@
     "0b4ee2346eab3587decbbe8b5697834ca5ab04c0": 1798415749365
   },
   "alerted": {},
-  "failures": {
-    "en: ASML export controls": 1,
-    "en: SMIC entity list OR sanctions": 1,
-    "zh: 阿斯麦 出口管制": 1
-  },
+  "failures": {},
   "seeded": {
     "en: ASML export controls": 1790378328290,
     "en: ASML Dutch government": 1790378328290,
