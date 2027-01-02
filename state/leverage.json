@@ -3175,15 +3175,17 @@
     "42ebc9dcf59326f20cce258ac2ac453064570a9e": 1798842287834,
     "717bb2754cdfaf32942c193dce3421fcde87aea2": 1798842287834,
     "0f28178e0ffec2f65875e3a8611f9bad1d1b5236": 1798842287834,
-    "fa2ba13aa4e468df12d19ba81fec1c3d16fe79a0": 1798842287834
+    "fa2ba13aa4e468df12d19ba81fec1c3d16fe79a0": 1798842287834,
+    "f10b3fb8a643b64df27f2d7f226011494c9f3cc1": 1798904556120,
+    "c35266591f94e699136b62df2d8ba50d66ebd937": 1798904556120,
+    "97344e0a46ac31c043119975f909a9a702e11b8f": 1798904556120,
+    "4ca25f1b563da824b1e4574a390e4d8fb6737b27": 1798904556120,
+    "1b53512361b80a2f65abb6e4c0a988cd63c370b6": 1798904556120,
+    "cefdfeeccb5b62d9cb2cb177fe6bfbd5ce86ffb8": 1798904556120,
+    "112c603e200f195e59e56f957208186c2a68e165": 1798904556120
   },
   "alerted": {},
-  "failures": {
-    "en: Anthropic IPO": 1,
-    "en: OpenAI IPO": 1,
-    "en: Anthropic secondary market": 1,
-    "en: OpenAI secondary market": 1
-  },
+  "failures": {},
   "seeded": {
     "en: Anthropic IPO": 1791857567797,
     "en: OpenAI IPO": 1791857567797,
